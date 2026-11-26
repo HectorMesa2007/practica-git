@@ -1,15 +1,15 @@
-\# Pactica-git
+# Pactica-git
 
-\## Practica en git
+## Practica en git
 
 1. Lista
 2. Lista
 
 ´´´Bloque de codigo
 
-\*\*Negrita\*\*
+**Negrita**
 
-(Enlace)\[https/:enlace]
+(Enlace)[https/:enlace]
 
 
 
